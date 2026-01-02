@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    text-align: center;   
+    background-color: #caf7e2;
+}
+.container{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.outer{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+.in{
+    height: 18vmin;
+    width: 18vmin;
+    background-color: #58B09C;
+    border-radius: 1rem;
+    border: none;
+    /* box-shadow: 0 0 1rem rgba(0, 0, 0, 0.1); */
+    font-size: 8vmin;
+    color: #4a442d;
+}
+#Resetbtn{
+    padding: 1rem;
+    border: none;
+    border-radius: 1rem;
+    background-color: #468c98;
+    font-size: 1.25rem;
+    color: #101419;
+}
+#NewBtn{
+     padding: 1rem;
+    border: none;
+    border-radius: 1rem;
+    background-color: #468c98;
+    font-size: 1.25rem;
+    color: #101419;
+}
+#msg{
+    font-size: 8vmin;
+}
+.msg-container{
+   height: 100vmin;
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   gap: 2rem;
+}
+.hide{
+    display: none;
+}
